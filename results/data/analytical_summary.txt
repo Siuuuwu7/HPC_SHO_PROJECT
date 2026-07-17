@@ -1,0 +1,14 @@
+======================================================================
+Analytical
+======================================================================
+
+Amplitude            : 1.000000
+Simulation Time      : 20.000000
+Time Step            : 0.500000
+Number of Steps      : 41
+Maximum Energy       : 0.500000
+Minimum Energy       : 0.500000
+Average Energy       : 0.500000
+Maximum Energy Error : 5.551115e-17
+Mean Energy Error    : 1.760110e-17
+RMS Energy Error     : 3.125791e-17

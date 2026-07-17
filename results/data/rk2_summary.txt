@@ -1,0 +1,14 @@
+======================================================================
+RK2
+======================================================================
+
+Amplitude            : 1.304960
+Simulation Time      : 20.000000
+Time Step            : 0.500000
+Number of Steps      : 41
+Maximum Energy       : 0.929620
+Minimum Energy       : 0.500000
+Average Energy       : 0.693299
+Maximum Energy Error : 4.296197e-01
+Mean Energy Error    : 1.932995e-01
+RMS Energy Error     : 2.311542e-01

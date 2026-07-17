@@ -1,0 +1,12 @@
+Metric,Value
+Solver,Analytical
+Amplitude,1.0
+Simulation Time,20.0
+Time Step,0.5
+Number of Steps,41
+Maximum Energy,0.5
+Minimum Energy,0.49999999999999994
+Average Energy,0.5
+Maximum Energy Error,5.551115123125783e-17
+Mean Energy Error,1.7601096731862238e-17
+RMS Energy Error,3.125791327837485e-17

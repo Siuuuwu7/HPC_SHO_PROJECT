@@ -1,0 +1,14 @@
+======================================================================
+RK45
+======================================================================
+
+Amplitude            : 1.000000
+Simulation Time      : 20.000000
+Time Step            : 0.500000
+Number of Steps      : 41
+Maximum Energy       : 0.500381
+Minimum Energy       : 0.499764
+Average Energy       : 0.500070
+Maximum Energy Error : 3.810229e-04
+Mean Energy Error    : 1.310502e-04
+RMS Energy Error     : 1.675148e-04

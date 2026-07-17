@@ -1,0 +1,14 @@
+======================================================================
+Euler
+======================================================================
+
+Amplitude            : 82.768082
+Simulation Time      : 20.000000
+Time Step            : 0.500000
+Number of Steps      : 41
+Maximum Energy       : 3761.581923
+Minimum Energy       : 0.500000
+Average Energy       : 458.680722
+Maximum Energy Error : 3.761082e+03
+Mean Energy Error    : 4.581807e+02
+RMS Energy Error     : 9.788665e+02

@@ -1,0 +1,12 @@
+Metric,Value
+Solver,RK45
+Amplitude,1.0
+Simulation Time,20.0
+Time Step,0.5
+Number of Steps,41
+Maximum Energy,0.50038102289023
+Minimum Energy,0.49976442573251334
+Average Energy,0.5000703269053279
+Maximum Energy Error,0.00038102289023000946
+Mean Energy Error,0.0001310501766398001
+RMS Energy Error,0.00016751475400723784
